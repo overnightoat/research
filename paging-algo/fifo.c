@@ -25,12 +25,6 @@ struct FIFO FIFO(const uint capacity) {
   return fifo;
 }
 
-// [head] -> NULL
-// [head] -> [a] -> ...
-// [tail] -> NULL
-//
-// [head] -> []
-
 int FIFOPop(FIFO_T **fifo) {
   if (*fifo == NULL) {
     return -1;
